@@ -1,0 +1,12 @@
+BACKROOMS: EL TIO RAUL - PSP (480x272)
+Se compila en GitHub (ver instrucciones en el chat): archivos main.c, font.h, Makefile, ICON0.PNG
+y el contenido de build.yml.txt pegado en un archivo nuevo llamado .github/workflows/build.yml
+IMPORTANTE: usa un repositorio NUEVO (no el de la 3DS, comparten nombres de archivo).
+
+Instalar: copia EBOOT.PBP a  ms0:/PSP/GAME/Backrooms/EBOOT.PBP  (la PSP necesita firmware custom).
+
+Controles
+  Analogico ............ moverte          R ............ correr (Raul te oye)
+  Cuadrado / Circulo ... girar (o cruceta izq/der)
+  Triangulo / Cruz ..... mirar arriba/abajo (o cruceta arriba/abajo)
+  START pausa   SELECT mapa   L calidad (480x272 / 240x136 / 160x90, se guarda)
